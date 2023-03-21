@@ -1,5 +1,6 @@
 Welcome to the TravelPlanSupport wiki!
 
+```
 プラン概要画面  
     ├ プラン一覧  
         ├ 入力項目  
@@ -21,3 +22,5 @@ Welcome to the TravelPlanSupport wiki!
                     ├ イベント削除  
                     ├ データ保存  
                     ├ 地図表示  
+EOF
+```
